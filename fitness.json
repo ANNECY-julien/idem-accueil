@@ -1,12 +1,17 @@
 {
-  "date": "2026-11-30",
-  "maj": "2026-11-30T16:50:57",
-  "moment": "17 h",
+  "date": "2026-12-01",
+  "maj": "2026-12-01T06:51:13",
+  "moment": "matin",
   "seance": {
-    "titre": "Repos",
-    "duree": "—",
-    "exercices": []
+    "titre": "Tapis + jambes et bas du dos",
+    "duree": "environ 40 min",
+    "exercices": [
+      "Tapis : 5 min à plat, à 5 km/h",
+      "Tapis : 20 min de marche à 6 km/h, pente 3 à 5 %",
+      "Leg curl assis (arrière des cuisses) : 3 × 12 à 28 kg",
+      "Lower back (bas du dos) : 3 × 12, léger, bras croisés"
+    ]
   },
-  "conseil": "Ce soir, reste au calme : une courte marche tranquille et quelques étirements doux suffisent. Prépare ton sac et ta bouteille d'eau pour demain. Sur le tapis, commence à plat et n'augmente la pente que si les jambes répondent bien.",
-  "demain": "Mardi : 25 min de marche sur tapis, puis jambes et bas du dos"
+  "conseil": "Sur le tapis, ne te tiens pas aux barres et garde une allure où tu peux parler ; baisse la pente si le cœur s'emballe ou si un mollet tire. Au leg curl, pose les mains sans serrer et arrête en cas de gêne à la cuisse ou au genou. Bois avant de commencer, souffle 60 s entre les séries et laisse les bras au repos.",
+  "demain": "Mercredi : vélo semi-allongé avec intervalles"
 }
