@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-01",
-  "maj": "2026-12-01T16:51:11",
-  "moment": "17 h",
+  "date": "2026-12-02",
+  "maj": "2026-12-02T06:55:00",
+  "moment": "matin",
   "seance": {
-    "titre": "Tapis + jambes et bas du dos",
+    "titre": "Vélo avec intervalles",
     "duree": "environ 40 min",
     "exercices": [
-      "Tapis : 5 min à plat, à 5 km/h",
-      "Tapis : 20 min de marche à 6 km/h, pente 3 à 5 %",
-      "Leg curl assis (arrière des cuisses) : 3 × 12 à 28 kg",
-      "Lower back (bas du dos) : 3 × 12, léger, bras croisés"
+      "Échauffement : 5 min, niveau 5 à 7, 60 à 70 tours/min",
+      "8 fois : 3 min tranquille (niveau 7 à 9, 80 à 90 tours/min)",
+      "puis 45 s plus fort (niveau 11 à 13, 90 à 95 tours/min)",
+      "Retour au calme : 5 min, niveau 4 à 5, étirements doux"
     ]
   },
-  "conseil": "La séance t'attend ce soir : commence tranquillement à plat, puis marche à une allure où tu peux encore parler, sans te tenir aux barres. Sur les deux machines, fais des mouvements lents et sans forcer des bras, avec 60 s de repos entre les séries. Bois avant de commencer, et baisse la pente ou la charge si quelque chose tire.",
-  "demain": "Mercredi : vélo semi-allongé avec intervalles"
+  "conseil": "Reste sur le vélo semi-allongé, dos calé, les mains posées sans t'appuyer. Garde environ 90 tours/min pour ménager la cuisse et le genou, et baisse d'un niveau si le cœur approche de 140. Si quelque chose tire, arrête les efforts forts et finis tranquillement.",
+  "demain": "Jeudi : elliptique + muscu hanches et abdos"
 }
