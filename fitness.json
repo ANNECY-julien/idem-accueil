@@ -1,17 +1,18 @@
 {
   "date": "2026-12-02",
-  "maj": "2026-12-02T11:50:41",
-  "moment": "matin",
+  "maj": "2026-12-02T12:34:43",
+  "moment": "12 h",
   "seance": {
-    "titre": "Vélo avec intervalles",
-    "duree": "environ 40 min",
+    "titre": "Vélo assis avec intervalles + abdos",
+    "duree": "environ 45 min",
     "exercices": [
       "Échauffement : 5 min, niveau 5 à 7, 60 à 70 tours/min",
       "8 fois : 3 min tranquille (niveau 6 à 8, 65 à 70 tours/min)",
       "puis 45 s plus fort (niveau 8 à 10, 75 à 80 tours/min)",
-      "Retour au calme : 5 min, niveau 4 à 5, étirements doux"
+      "Retour au calme : 5 min, niveau 4 à 5, étirements doux",
+      "Abdos : crunch court au sol, 3 × 12, genoux pliés, bras croisés"
     ]
   },
-  "conseil": "Reste sur le vélo semi-allongé, dos calé, les mains posées sans t'appuyer. Garde ta cadence habituelle, autour de 65 à 70 tours/min : le plus fort se fait avec un peu plus de résistance, pas avec des jambes qui tournent vite. Si la cuisse force, baisse d'un niveau ou arrête les efforts forts et finis tranquillement.",
+  "conseil": "Fais la séance sur le vélo assis, dos calé : pédale régulièrement, sans à-coups, à 80 tours/min maximum dans l'effort. Si le genou tire, arrête les efforts forts et finis tranquillement. Pour les abdos, garde le bas du dos plaqué au sol, ne lève que les épaules et monte lentement, sans tirer sur la nuque.",
   "demain": "Jeudi : elliptique + muscu hanches et abdos"
 }
