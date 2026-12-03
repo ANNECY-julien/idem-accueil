@@ -1,18 +1,17 @@
 {
   "date": "2026-12-03",
-  "maj": "2026-12-03T06:51:46",
-  "moment": "matin",
+  "maj": "2026-12-03T16:51:37",
+  "moment": "17 h",
   "seance": {
-    "titre": "Elliptique + muscu hanches et abdos",
+    "titre": "Elliptique + muscu hanches et abdos (faite)",
     "duree": "environ 40 min",
     "exercices": [
-      "Elliptique : 5 min d'échauffement, niveau 6, 50 à 55 tours/min",
-      "Puis 20 min niveau 9 à 11, 55 à 60 tours/min, en pouvant parler",
-      "Hanches : machine abducteurs, 3 × 12, léger et lent",
-      "Abdos : crunch machine, 3 × 12, charge modérée, mouvement lent",
-      "Fin : étirements doux des mollets, cuisses et hanches"
+      "Elliptique : échauffement puis effort régulier",
+      "Hanches : machine abducteurs, mouvement lent",
+      "Abdos : crunch machine, mouvement contrôlé",
+      "Ce soir : étirements doux et récupération"
     ]
   },
-  "conseil": "Sur l'elliptique, tiens les poignées fixes sans serrer et ne sollicite pas les bras ni les épaules. Garde les chiffres du programme : si le cœur approche de ton plafond, baisse d'un niveau ; si c'est facile, monte un peu la résistance plutôt que la vitesse. Bois bien avant, échauffe les mollets en douceur et arrête l'exercice en cas de douleur au genou ou au mollet.",
+  "conseil": "Bravo, la séance est faite : ce soir, bois bien, étire en douceur les hanches, les cuisses et les mollets, et vise une bonne nuit. Pour la prochaine séance d'abducteurs, allège la charge et garde un mouvement lent, sans jamais forcer sur une gêne. Demain, ne roule que si tu te sens bien reposé, tranquillement et sans sprint.",
   "demain": "Vendredi (optionnel) : vélo assis en endurance, sans sprint, ou repos"
 }
