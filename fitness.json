@@ -1,17 +1,18 @@
 {
-  "date": "2026-12-03",
-  "maj": "2026-12-03T16:51:37",
-  "moment": "17 h",
+  "date": "2026-12-04",
+  "maj": "2026-12-04T06:50:53",
+  "moment": "matin",
   "seance": {
-    "titre": "Elliptique + muscu hanches et abdos (faite)",
-    "duree": "environ 40 min",
+    "titre": "Vélo assis en endurance (optionnelle)",
+    "duree": "40 min",
     "exercices": [
-      "Elliptique : échauffement puis effort régulier",
-      "Hanches : machine abducteurs, mouvement lent",
-      "Abdos : crunch machine, mouvement contrôlé",
-      "Ce soir : étirements doux et récupération"
+      "Échauffement 5 min : niveau 5 à 7, pédalage souple",
+      "Endurance 30 min : niveau 6 à 8, 65 à 70 tours/min",
+      "Cœur entre 120 et 130 : tu peux parler",
+      "Pas de sprint, mains posées sans appuyer",
+      "Retour au calme 5 min, puis étirements doux"
     ]
   },
-  "conseil": "Bravo, la séance est faite : ce soir, bois bien, étire en douceur les hanches, les cuisses et les mollets, et vise une bonne nuit. Pour la prochaine séance d'abducteurs, allège la charge et garde un mouvement lent, sans jamais forcer sur une gêne. Demain, ne roule que si tu te sens bien reposé, tranquillement et sans sprint.",
-  "demain": "Vendredi (optionnel) : vélo assis en endurance, sans sprint, ou repos"
+  "conseil": "Cette séance est facultative : fais-la seulement si tu te sens frais, sinon le repos est un bon choix. Dos calé et pédalage régulier : si le genou ou la cuisse se font sentir, baisse le niveau, et arrête si la gêne persiste. Si le cœur dépasse 130, retire un niveau, laisse les bras et les épaules relâchés et bois bien, surtout pour éviter les crampes au mollet.",
+  "demain": "Repos"
 }
