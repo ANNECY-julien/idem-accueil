@@ -1,18 +1,12 @@
 {
-  "date": "2026-12-04",
-  "maj": "2026-12-04T16:51:08",
-  "moment": "17 h",
+  "date": "2026-12-05",
+  "maj": "2026-12-05T06:51:08",
+  "moment": "matin",
   "seance": {
-    "titre": "Vélo assis en endurance (optionnelle)",
-    "duree": "40 min",
-    "exercices": [
-      "Échauffement 5 min : niveau 5 à 7, 60 à 70 tours/min",
-      "Endurance 30 min : niveau 6 à 8, 65 à 70 tours/min",
-      "Cœur entre 120 et 130 : tu peux parler",
-      "Pas de sprint, mains posées sans appuyer",
-      "Retour au calme 5 min, puis étirements doux"
-    ]
+    "titre": "Repos",
+    "duree": "Journée de récupération",
+    "exercices": []
   },
-  "conseil": "La séance du jour n'est pas encore notée : si tu te sens frais ce soir, fais-la tranquillement, sinon le repos est un très bon choix. Garde un pédalage régulier, retire un niveau si le cœur dépasse 130 et arrête en cas de gêne qui persiste. Bois bien, étire-toi doucement à la fin, puis note ton ressenti.",
+  "conseil": "Aujourd'hui, récupère : une marche tranquille et quelques étirements doux des mollets et des cuisses suffisent. Bois régulièrement et ménage le genou et l'épaule, sans charge ni effort intense. À la reprise, vise un effort régulier avec le cœur sous 138 et allège dès qu'une gêne apparaît.",
   "demain": "Repos"
 }
