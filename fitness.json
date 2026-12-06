@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-05",
-  "maj": "2026-12-05T16:50:59",
-  "moment": "17 h",
+  "date": "2026-12-06",
+  "maj": "2026-12-06T06:52:00",
+  "moment": "matin",
   "seance": {
     "titre": "Repos",
     "duree": "Journée de récupération",
     "exercices": []
   },
-  "conseil": "Ce soir, pas de séance : fais 10 minutes d'étirements doux (mollets, cuisses, hanches) et bois régulièrement. Demain, repos aussi, avec une marche tranquille si l'envie est là. Pour la reprise de mardi, démarre en douceur, garde un effort bien contrôlé et allège dès qu'une gêne apparaît.",
+  "conseil": "Aujourd'hui, pas de séance : une marche tranquille et 10 minutes d'étirements doux (mollets, cuisses, hanches) suffisent. Bois régulièrement et dors bien pour bien repartir. Mardi, reste sur les chiffres du programme pendant les efforts ; si c'est facile, monte un peu la résistance plutôt que la vitesse, et allège dès qu'une gêne apparaît.",
   "demain": "Repos"
 }
