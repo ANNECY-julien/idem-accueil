@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "maj": "2026-12-06T06:52:00",
-  "moment": "matin",
+  "maj": "2026-12-06T16:52:00",
+  "moment": "17 h",
   "seance": {
     "titre": "Repos",
     "duree": "Journée de récupération",
     "exercices": []
   },
-  "conseil": "Aujourd'hui, pas de séance : une marche tranquille et 10 minutes d'étirements doux (mollets, cuisses, hanches) suffisent. Bois régulièrement et dors bien pour bien repartir. Mardi, reste sur les chiffres du programme pendant les efforts ; si c'est facile, monte un peu la résistance plutôt que la vitesse, et allège dès qu'une gêne apparaît.",
+  "conseil": "Dimanche de repos : une marche tranquille et 10 minutes d'étirements doux (mollets, cuisses, hanches) suffisent. Bois régulièrement et couche-toi tôt pour bien récupérer. Mardi, ce sera vélo puis muscu dos et obliques : garde des charges légères et des mouvements lents.",
   "demain": "Repos"
 }
