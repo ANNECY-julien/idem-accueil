@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "maj": "2026-12-07T12:30:00",
-  "moment": "midi",
+  "maj": "2026-12-07T17:00:00",
+  "moment": "17 h",
   "seance": {
     "titre": "Tapis japonais + chest press",
     "duree": "35 min de tapis + 1 exercice de muscu",
@@ -13,6 +13,6 @@
       "Chest press : 3 séries de 12, départ 14 kg"
     ]
   },
-  "conseil": "Pendant les phases fortes, tu dois parler par mots courts : si tu ne peux plus, baisse la pente avant la vitesse. Pendant les phases tranquilles, laisse le souffle redescendre vraiment. Bois avant et garde 60 secondes de repos entre les séries de muscu.",
+  "conseil": "La séance du jour n'est pas encore faite : il reste du temps ce soir pour la faire. Même courte, elle compte, et demain c'est repos. Échauffe-toi bien, bois avant, et baisse la pente avant la vitesse si le souffle devient trop court.",
   "demain": "Repos"
 }
