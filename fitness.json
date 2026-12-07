@@ -1,12 +1,18 @@
 {
   "date": "2026-12-07",
-  "maj": "2026-12-07T06:55:00",
-  "moment": "matin",
+  "maj": "2026-12-07T12:30:00",
+  "moment": "midi",
   "seance": {
-    "titre": "Repos",
-    "duree": "Journée de récupération",
-    "exercices": []
+    "titre": "Tapis japonais + chest press",
+    "duree": "35 min de tapis + 1 exercice de muscu",
+    "exercices": [
+      "5 min de marche à plat, 4,5 km/h",
+      "5 fois : 3 min tranquille (4,5 km/h, pente 2 %)",
+      "puis 3 min fort (6 km/h, pente 5 %)",
+      "3 min de marche lente pour finir, puis étirements",
+      "Chest press : 3 séries de 12, départ 14 kg"
+    ]
   },
-  "conseil": "Lundi de repos : une marche tranquille et 10 minutes d'étirements doux (mollets, cuisses, hanches) suffisent. Bois régulièrement et couche-toi tôt. Demain, vélo puis muscu dos et obliques : charges légères, mouvements lents, et si le cœur approche 138, baisse d'un niveau.",
-  "demain": "Mardi : vélo + muscu dos et obliques (rowing, rotary torso)"
+  "conseil": "Pendant les phases fortes, tu dois parler par mots courts : si tu ne peux plus, baisse la pente avant la vitesse. Pendant les phases tranquilles, laisse le souffle redescendre vraiment. Bois avant et garde 60 secondes de repos entre les séries de muscu.",
+  "demain": "Repos"
 }
