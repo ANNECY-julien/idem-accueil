@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-06",
-  "maj": "2026-12-06T16:52:00",
-  "moment": "17 h",
+  "date": "2026-12-07",
+  "maj": "2026-12-07T06:55:00",
+  "moment": "matin",
   "seance": {
     "titre": "Repos",
     "duree": "Journée de récupération",
     "exercices": []
   },
-  "conseil": "Dimanche de repos : une marche tranquille et 10 minutes d'étirements doux (mollets, cuisses, hanches) suffisent. Bois régulièrement et couche-toi tôt pour bien récupérer. Mardi, ce sera vélo puis muscu dos et obliques : garde des charges légères et des mouvements lents.",
-  "demain": "Repos"
+  "conseil": "Lundi de repos : une marche tranquille et 10 minutes d'étirements doux (mollets, cuisses, hanches) suffisent. Bois régulièrement et couche-toi tôt. Demain, vélo puis muscu dos et obliques : charges légères, mouvements lents, et si le cœur approche 138, baisse d'un niveau.",
+  "demain": "Mardi : vélo + muscu dos et obliques (rowing, rotary torso)"
 }
