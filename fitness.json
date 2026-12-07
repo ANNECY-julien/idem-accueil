@@ -1,18 +1,17 @@
 {
   "date": "2026-12-07",
-  "maj": "2026-12-07T17:00:00",
-  "moment": "17 h",
+  "maj": "2026-12-07T21:40:00",
+  "moment": "soir",
   "seance": {
-    "titre": "Tapis japonais + chest press",
-    "duree": "35 min de tapis + 1 exercice de muscu",
+    "titre": "Marche à pied (réalisée)",
+    "duree": "37 min",
     "exercices": [
-      "5 min de marche à plat, 4,5 km/h",
-      "5 fois : 3 min tranquille (4,5 km/h, pente 2 %)",
-      "puis 3 min fort (6 km/h, pente 5 %)",
-      "3 min de marche lente pour finir, puis étirements",
-      "Chest press : 3 séries de 12, départ 14 kg"
+      "Marche à rythme soutenu pendant 37 min",
+      "Cadence régulière, environ 92 pas par minute",
+      "Quelques accélérations douces, cœur resté dans la zone d'endurance",
+      "Séance maîtrisée, sans effort excessif"
     ]
   },
-  "conseil": "La séance du jour n'est pas encore faite : il reste du temps ce soir pour la faire. Même courte, elle compte, et demain c'est repos. Échauffe-toi bien, bois avant, et baisse la pente avant la vitesse si le souffle devient trop court.",
-  "demain": "Repos"
+  "conseil": "Belle marche, régulière et bien contrôlée : c'est exactement le bon dosage pour un lundi. Bois, étire doucement mollets et cuisses, et couche-toi tôt. Demain, vélo puis muscu dos et obliques : charges légères, mouvements lents, et baisse d'un niveau si le cœur monte trop.",
+  "demain": "Mardi : vélo + muscu dos et obliques (rowing, rotary torso)"
 }
