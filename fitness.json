@@ -1,17 +1,12 @@
 {
-  "date": "2026-12-07",
-  "maj": "2026-12-07T21:40:00",
-  "moment": "soir",
+  "date": "2026-12-08",
+  "maj": "2026-12-08T06:50:53",
+  "moment": "matin",
   "seance": {
-    "titre": "Marche à pied (réalisée)",
-    "duree": "37 min",
-    "exercices": [
-      "Marche à rythme soutenu pendant 37 min",
-      "Cadence régulière, environ 92 pas par minute",
-      "Quelques accélérations douces, cœur resté dans la zone d'endurance",
-      "Séance maîtrisée, sans effort excessif"
-    ]
+    "titre": "Repos",
+    "duree": "Repos",
+    "exercices": []
   },
-  "conseil": "Belle marche, régulière et bien contrôlée : c'est exactement le bon dosage pour un lundi. Bois, étire doucement mollets et cuisses, et couche-toi tôt. Demain, vélo puis muscu dos et obliques : charges légères, mouvements lents, et baisse d'un niveau si le cœur monte trop.",
-  "demain": "Mardi : vélo + muscu dos et obliques (rowing, rotary torso)"
+  "conseil": "Journée de récupération : une marche tranquille si tu en as envie, puis des étirements doux des mollets et des cuisses, sans forcer. Bois régulièrement et dors bien. Demain sur le vélo, reste régulier, laisse le cœur redescendre entre les efforts et allège si le genou ou la cuisse tire.",
+  "demain": "Mercredi : vélo en intervalles + muscu dos (rowing assis)"
 }
