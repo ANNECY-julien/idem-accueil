@@ -1,18 +1,18 @@
 {
   "date": "2026-12-09",
-  "maj": "2026-12-09T08:43:18",
-  "moment": "matin",
+  "maj": "2026-12-09T17:00:00",
+  "moment": "17 h",
   "seance": {
     "titre": "Elliptique – intervalles",
     "duree": "40 min",
     "exercices": [
       "5 min d'échauffement, niveau 6, 50-55 tours/min",
-      "6 fois : 3 min tranquille (niveau 9-11) puis 1 min fort (niveau 14-16)",
-      "Cœur : 138 au maximum, un niveau de moins s'il monte trop",
+      "6 fois : 3 min tranquille puis 1 min fort",
+      "Dernière étape un cran plus douce, pour pouvoir encore parler",
       "5 min de retour au calme, puis étirements",
-      "Muscu : rowing assis, 3×12, prise neutre, coudes près du corps"
+      "Muscu : rowing assis, 3×12, prise neutre (non fait aujourd'hui)"
     ]
   },
-  "conseil": "Sur l'elliptique, garde le même rythme régulier et profite des 3 minutes tranquilles pour faire redescendre le souffle. Tiens les poignées fixes si les épaules fatiguent, et baisse d'un niveau si le cœur s'approche de 140. Demain, vélo tranquille : aucun sprint.",
+  "conseil": "Belle séance d'elliptique : tu as bien récupéré entre les efforts. Ce soir, hydrate-toi, étire les jambes et dors bien. Demain, vélo tranquille avec le leg curl : pas de sprint, et on garde la dernière étape un cran plus douce.",
   "demain": "Jeudi : vélo en endurance + muscu jambes (leg curl)"
 }
