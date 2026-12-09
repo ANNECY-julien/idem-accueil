@@ -1,12 +1,18 @@
 {
-  "date": "2026-12-08",
-  "maj": "2026-12-08T16:50:45",
-  "moment": "17 h",
+  "date": "2026-12-09",
+  "maj": "2026-12-09T06:55:00",
+  "moment": "matin",
   "seance": {
-    "titre": "Repos",
-    "duree": "Repos",
-    "exercices": []
+    "titre": "Vélo en intervalles + muscu dos",
+    "duree": "environ 35 min",
+    "exercices": [
+      "5 min d'échauffement, niveau 5-7, 60-70 tours/min",
+      "6 fois : 3 min tranquille (niveau 7-9), puis 1 min fort (niveau 10-12)",
+      "Cœur : 138 maximum, on baisse d'un niveau s'il approche 140",
+      "Rowing assis 3×12, prise neutre, coudes près du corps",
+      "Étirements doux pour finir"
+    ]
   },
-  "conseil": "Ce soir, on récupère : une petite marche tranquille si tu en as envie et quelques étirements doux. Bois bien et couche-toi tôt pour arriver en forme demain. Sur le vélo, garde les efforts réguliers, laisse le souffle redescendre entre chacun et allège à la moindre gêne.",
-  "demain": "Mercredi : vélo en intervalles + muscu dos (rowing assis)"
+  "conseil": "Sur le vélo, reste assis, dos calé, et garde un pédalage régulier : les jambes fatiguent avant le souffle, alors monte le niveau doucement plutôt que d'un coup. Au rowing, charge modérée avec les 2 dernières reps dures mais propres. Si le genou ou l'épaule tirent, baisse la charge ou saute l'exercice.",
+  "demain": "Jeudi : elliptique en endurance + muscu jambes (leg curl)"
 }
