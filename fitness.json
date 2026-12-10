@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-09",
-  "maj": "2026-12-09T17:00:00",
-  "moment": "17 h",
+  "date": "2026-12-10",
+  "maj": "2026-12-10T06:55:00",
+  "moment": "matin",
   "seance": {
-    "titre": "Elliptique – intervalles",
-    "duree": "40 min",
+    "titre": "Vélo – endurance + leg curl",
+    "duree": "35 min",
     "exercices": [
-      "5 min d'échauffement, niveau 6, 50-55 tours/min",
-      "6 fois : 3 min tranquille puis 1 min fort",
-      "Dernière étape un cran plus douce, pour pouvoir encore parler",
-      "5 min de retour au calme, puis étirements",
-      "Muscu : rowing assis, 3×12, prise neutre (non fait aujourd'hui)"
+      "5 min d'échauffement, niveau 5-7, 60-70 tours/min",
+      "25 min d'endurance, niveau 8-10, 65-75 tours/min, sans sprint",
+      "Tu dois pouvoir parler : sinon baisse d'un niveau",
+      "Muscu : leg curl assis, 3×12, charge de la dernière fois",
+      "Étirements doux des jambes pour finir"
     ]
   },
-  "conseil": "Belle séance d'elliptique : tu as bien récupéré entre les efforts. Ce soir, hydrate-toi, étire les jambes et dors bien. Demain, vélo tranquille avec le leg curl : pas de sprint, et on garde la dernière étape un cran plus douce.",
-  "demain": "Jeudi : vélo en endurance + muscu jambes (leg curl)"
+  "conseil": "Séance tranquille ce matin : pas d'efforts forts, le but est de récupérer de l'elliptique d'hier. Si la cuisse ou le genou tirent, baisse le niveau et saute le leg curl s'il faut. Bois bien avant et après, et garde les mains posées sans serrer.",
+  "demain": "Repos"
 }
