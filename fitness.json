@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "maj": "2026-12-10T06:55:00",
-  "moment": "matin",
+  "maj": "2026-12-10T16:52:00",
+  "moment": "17 h",
   "seance": {
     "titre": "Vélo – endurance + leg curl",
     "duree": "35 min",
@@ -13,6 +13,6 @@
       "Étirements doux des jambes pour finir"
     ]
   },
-  "conseil": "Séance tranquille ce matin : pas d'efforts forts, le but est de récupérer de l'elliptique d'hier. Si la cuisse ou le genou tirent, baisse le niveau et saute le leg curl s'il faut. Bois bien avant et après, et garde les mains posées sans serrer.",
+  "conseil": "La séance du jour n'est pas encore faite : fais-la ce soir, tranquille, c'est une séance d'endurance sans effort fort. Garde le cœur sous la zone où tu peux encore parler, et baisse le niveau si la cuisse tire. Bois avant et après.",
   "demain": "Repos"
 }
