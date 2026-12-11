@@ -1,18 +1,12 @@
 {
-  "date": "2026-12-10",
-  "maj": "2026-12-10T16:52:00",
-  "moment": "17 h",
+  "date": "2026-12-11",
+  "maj": "2026-12-11T06:50:46",
+  "moment": "matin",
   "seance": {
-    "titre": "Vélo – endurance + leg curl",
-    "duree": "35 min",
-    "exercices": [
-      "5 min d'échauffement, niveau 5-7, 60-70 tours/min",
-      "25 min d'endurance, niveau 8-10, 65-75 tours/min, sans sprint",
-      "Tu dois pouvoir parler : sinon baisse d'un niveau",
-      "Muscu : leg curl assis, 3×12, charge de la dernière fois",
-      "Étirements doux des jambes pour finir"
-    ]
+    "titre": "Repos",
+    "duree": "",
+    "exercices": []
   },
-  "conseil": "La séance du jour n'est pas encore faite : fais-la ce soir, tranquille, c'est une séance d'endurance sans effort fort. Garde le cœur sous la zone où tu peux encore parler, et baisse le niveau si la cuisse tire. Bois avant et après.",
+  "conseil": "Aujourd'hui, pas de sport : c'est le jour où le corps assimile les efforts de la semaine. Marche légère et étirements doux si tu en as envie, bois bien et dors assez. Lundi on reprend avec le tapis japonais, donc ménage tes jambes.",
   "demain": "Repos"
 }
