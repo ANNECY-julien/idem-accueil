@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-12",
-  "maj": "2026-12-12T16:51:04",
-  "moment": "17 h",
+  "date": "2026-12-13",
+  "maj": "2026-12-13T06:50:42",
+  "moment": "matin",
   "seance": {
     "titre": "Repos",
     "duree": "",
     "exercices": []
   },
-  "conseil": "Pas de séance ce soir : laisse tes muscles récupérer, avec au plus une marche tranquille, quelques étirements doux et de quoi boire régulièrement. Lundi, au tapis japonais, reste à 5 % de pente pour les parties fortes, avec un cœur sous 138, et commence léger au rotary torso.",
-  "demain": "Repos (prochaine séance : lundi, tapis japonais + rotary torso)"
+  "conseil": "Repos aujourd'hui : une marche tranquille et quelques étirements doux des mollets et des cuisses suffisent, en buvant régulièrement. Demain au tapis japonais, garde 5 % de pente sur les parties fortes et ralentis au moindre signal au mollet ou au genou. Au rotary torso, commence léger, avec une rotation lente.",
+  "demain": "Tapis japonais + rotary torso"
 }
