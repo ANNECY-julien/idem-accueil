@@ -1,12 +1,18 @@
 {
-  "date": "2026-12-13",
-  "maj": "2026-12-13T16:51:06",
-  "moment": "17 h",
+  "date": "2026-12-14",
+  "maj": "2026-12-14T06:50:58",
+  "moment": "matin",
   "seance": {
-    "titre": "Repos",
-    "duree": "",
-    "exercices": []
+    "titre": "Tapis japonais + rotary torso",
+    "duree": "35 min + 10 min de muscu",
+    "exercices": [
+      "Échauffement : 5 min à plat à 4,5 km/h",
+      "5 fois : 3 min tranquille (4,5 km/h, pente 2 %)",
+      "Puis 3 min fort (6 km/h, pente 5 %), en marchant",
+      "Retour au calme : 3 min de marche lente et étirements",
+      "Rotary torso : 3 × 12 par côté, 23 à 25 kg, rotation lente"
+    ]
   },
-  "conseil": "Journée de récupération : une petite marche tranquille et quelques étirements doux des mollets et des cuisses ce soir suffisent, en buvant régulièrement. Demain au tapis japonais, reste à 5 % de pente sur les parties fortes et ralentis au moindre signal douloureux. Au rotary torso, commence léger, avec une rotation lente.",
-  "demain": "Tapis japonais + rotary torso"
+  "conseil": "Sur les parties fortes, garde la pente à 5 % et un effort où tu peux encore dire quelques mots ; si le cœur grimpe trop, ralentis. Bois avant de commencer et, au moindre tiraillement au mollet ou au genou, mets la pente à 0 et ralentis. Au rotary torso, commence à 23 kg et ne force pas avec les épaules.",
+  "demain": "Elliptique en endurance + crunch machine"
 }
