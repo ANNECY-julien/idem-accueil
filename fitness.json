@@ -1,18 +1,17 @@
 {
   "date": "2026-12-14",
-  "maj": "2026-12-14T06:50:58",
-  "moment": "matin",
+  "maj": "2026-12-14T16:51:05",
+  "moment": "17 h",
   "seance": {
-    "titre": "Tapis japonais + rotary torso",
-    "duree": "35 min + 10 min de muscu",
+    "titre": "Elliptique intervalles + rowing (faite)",
+    "duree": "30 min + muscu",
     "exercices": [
-      "Échauffement : 5 min à plat à 4,5 km/h",
-      "5 fois : 3 min tranquille (4,5 km/h, pente 2 %)",
-      "Puis 3 min fort (6 km/h, pente 5 %), en marchant",
-      "Retour au calme : 3 min de marche lente et étirements",
-      "Rotary torso : 3 × 12 par côté, 23 à 25 kg, rotation lente"
+      "Échauffement : 5 min à l'elliptique, tranquille",
+      "6 fois : 3 min tranquille (niveau 9 à 11)",
+      "Puis 1 min fort (niveau 14 à 16)",
+      "Rowing assis : 3 × 12, coudes près du corps"
     ]
   },
-  "conseil": "Sur les parties fortes, garde la pente à 5 % et un effort où tu peux encore dire quelques mots ; si le cœur grimpe trop, ralentis. Bois avant de commencer et, au moindre tiraillement au mollet ou au genou, mets la pente à 0 et ralentis. Au rotary torso, commence à 23 kg et ne force pas avec les épaules.",
-  "demain": "Elliptique en endurance + crunch machine"
+  "conseil": "Bravo, la séance du jour est faite : ce soir, place à la récupération, bois bien, étire-toi doucement et vise une bonne nuit. Demain au tapis, commence à plat, ne dépasse pas 6 % de pente et ralentis dès que tu ne peux plus dire quelques mots.",
+  "demain": "Tapis japonais (marche) + chest press"
 }
