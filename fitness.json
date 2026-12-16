@@ -1,18 +1,12 @@
 {
-  "date": "2026-12-15",
-  "maj": "2026-12-15T16:55:00",
-  "moment": "17 h",
+  "date": "2026-12-16",
+  "maj": "2026-12-16T06:50:00",
+  "moment": "matin",
   "seance": {
-    "titre": "Tapis japonais + chest press",
-    "duree": "35 min + muscu",
-    "exercices": [
-      "5 min de marche à plat, tranquille",
-      "5 fois : 3 min tranquille (pente 2 %)",
-      "Puis 3 min plus fort : pente 6 % maximum",
-      "3 min de marche lente et étirements",
-      "Chest press : 3 × 12, prise neutre, bras pas tendus à fond"
-    ]
+    "titre": "Repos",
+    "duree": "0 min",
+    "exercices": []
   },
-  "conseil": "Séance du jour faite et ressentie facile : bravo. Ce soir, bois bien et fais quelques étirements doux. Demain c'est repos : le muscle se construit pendant la récupération, donc pas de sport, juste une marche légère si tu en as envie. Pour la prochaine fois au chest press, tu peux tenter un petit cran de plus si les 12 répétitions restent propres.",
-  "demain": "Repos"
+  "conseil": "Aujourd'hui, récupère : une petite marche tranquille et des étirements doux des mollets et des cuisses suffisent, et pense à bien boire. Demain sur le vélo, reste en endurance modérée (cœur sous 138) ; au moindre signal au genou ou à la cuisse, baisse la résistance ou finis sur l'elliptique.",
+  "demain": "Vélo en endurance modérée (30 min) + leg curl"
 }
