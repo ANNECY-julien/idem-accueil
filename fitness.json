@@ -1,12 +1,18 @@
 {
-  "date": "2026-12-16",
-  "maj": "2026-12-16T16:50:00",
-  "moment": "17 h",
+  "date": "2026-12-17",
+  "maj": "2026-12-17T06:50:59",
+  "moment": "matin",
   "seance": {
-    "titre": "Repos",
-    "duree": "0 min",
-    "exercices": []
+    "titre": "Vélo en endurance modérée + leg curl",
+    "duree": "environ 45 min",
+    "exercices": [
+      "Vélo semi-allongé, 5 min d'échauffement : niveau 5 à 7, 60 à 70 tr/min",
+      "25 min régulières : niveau 6 à 8, 75 à 80 tr/min, sans sprint",
+      "Cœur entre 120 et 130 : tu peux encore parler",
+      "Leg curl assis : 3 séries de 12, départ 28 kg, 60 s de repos",
+      "Leg curl occupé : lombaires (lower back) à la place, charge légère"
+    ]
   },
-  "conseil": "Ce soir, on récupère : le muscle se construit aussi au repos. Bois bien, fais quelques étirements doux si tu veux et couche-toi tôt. Demain sur le vélo, reste à une allure où tu peux parler, avec le cœur sous 138, et baisse la résistance à la moindre gêne.",
-  "demain": "Vélo en endurance modérée (30 min) + leg curl"
+  "conseil": "Pédale souple et note à quelle minute une gêne apparaît à la cuisse ou au genou : baisse alors d'un niveau, et si la douleur est franche, arrête le vélo et finis sur l'elliptique. Garde le cœur sous 138 et, si la ceinture affiche un chiffre étonnant, fie-toi à ton souffle. Au leg curl, mouvement lent et contrôlé, sans forcer sur le genou.",
+  "demain": "Optionnel : elliptique en endurance (30 min) + lombaires, sinon repos"
 }
