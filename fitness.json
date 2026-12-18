@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "maj": "2026-12-18T06:52:00",
-  "moment": "matin",
+  "maj": "2026-12-18T16:55:00",
+  "moment": "17 h",
   "seance": {
     "titre": "Elliptique en endurance + lombaires (optionnelle)",
     "duree": "environ 40 min",
@@ -13,6 +13,6 @@
       "Étirements doux pour finir"
     ]
   },
-  "conseil": "Séance facultative : si le corps est fatigué après la séance d'hier, remplace-la par une marche légère ou du repos. Si tu y vas, reste en endurance tranquille, poignées fixes pour ménager l'épaule, et baisse d'un niveau dès que le souffle devient court. Aux lombaires, un mouvement lent et léger suffit.",
+  "conseil": "Il est encore temps de la faire ce soir : cette séance est tranquille et boucle bien la semaine. Reste en endurance, poignées fixes pour ménager l'épaule, et baisse d'un niveau dès que le souffle devient court. Si tu te sens fatigué, une marche légère suffit, le repos de demain fera le reste.",
   "demain": "Repos"
 }
