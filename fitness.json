@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-17",
-  "maj": "2026-12-17T16:50:40",
-  "moment": "17 h",
+  "date": "2026-12-18",
+  "maj": "2026-12-18T06:52:00",
+  "moment": "matin",
   "seance": {
-    "titre": "Vélo en endurance modérée + leg curl",
-    "duree": "environ 45 min",
+    "titre": "Elliptique en endurance + lombaires (optionnelle)",
+    "duree": "environ 40 min",
     "exercices": [
-      "Vélo semi-allongé, 5 min d'échauffement : niveau 5 à 7, 60 à 70 tr/min",
-      "25 min régulières : niveau 6 à 8, 75 à 80 tr/min, sans sprint",
+      "Elliptique, 5 min d'échauffement : niveau 6, 50 à 55 tr/min",
+      "25 min régulières : niveau 9 à 11, 55 à 60 tr/min, sans forcer",
       "Effort tranquille : tu peux encore parler",
-      "Leg curl assis : 3 séries de 12, départ 28 kg, 60 s de repos",
-      "Leg curl occupé : lombaires (lower back) à la place, charge légère"
+      "Lower back (lombaires) : 3 séries de 12, charge légère, amplitude réduite",
+      "Étirements doux pour finir"
     ]
   },
-  "conseil": "La séance t'attend ce soir : environ 45 min tranquilles, c'est le bon moment pour t'y mettre. Pédale souple sans chercher la performance, et à la moindre gêne baisse d'un niveau ou passe à l'elliptique. Au leg curl, fais un mouvement lent et contrôlé.",
-  "demain": "Optionnel : elliptique en endurance (30 min) + lombaires, sinon repos"
+  "conseil": "Séance facultative : si le corps est fatigué après la séance d'hier, remplace-la par une marche légère ou du repos. Si tu y vas, reste en endurance tranquille, poignées fixes pour ménager l'épaule, et baisse d'un niveau dès que le souffle devient court. Aux lombaires, un mouvement lent et léger suffit.",
+  "demain": "Repos"
 }
