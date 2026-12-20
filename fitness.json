@@ -1,12 +1,12 @@
 {
   "date": "2026-12-20",
-  "maj": "2026-12-20T06:52:00",
-  "moment": "matin",
+  "maj": "2026-12-20T16:52:00",
+  "moment": "17 h",
   "seance": {
     "titre": "Repos",
     "duree": "0 min",
     "exercices": []
   },
-  "conseil": "Aujourd'hui, pas de séance : c'est pendant le repos que le corps progresse. Une petite marche tranquille, des étirements doux et de l'eau suffisent. Dors bien pour attaquer demain avec le tapis japonais, en gardant le cœur sous ta limite et en ménageant genou et épaule.",
-  "demain": "Tapis japonais (5 × 3 min tranquille / 3 min fort) + tirage vertical léger, 3×12"
+  "conseil": "Dimanche de repos : le corps récupère et se renforce pendant que tu ne fais rien. Marche tranquille, étirements doux et bonne hydratation suffisent. Couche-toi à une heure raisonnable pour être en forme demain, et garde le cœur sous ta limite sur le tapis.",
+  "demain": "Tapis japonais (5 × 3 min tranquille / 3 min fort, fort à 5,5 km/h) + tirage vertical léger, 3×12"
 }
