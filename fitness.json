@@ -1,12 +1,18 @@
 {
-  "date": "2026-12-20",
-  "maj": "2026-12-20T16:52:00",
-  "moment": "17 h",
+  "date": "2026-12-21",
+  "maj": "2026-12-21T06:51:00",
+  "moment": "matin",
   "seance": {
-    "titre": "Repos",
-    "duree": "0 min",
-    "exercices": []
+    "titre": "Tapis japonais + tirage vertical",
+    "duree": "50 min",
+    "exercices": [
+      "Échauffement : 5 min à plat, 4,5 km/h",
+      "5 fois : 3 min tranquille (4,5 km/h, pente 2 %)",
+      "puis 3 min fort (6 km/h, pente 5 %), cœur sous 138",
+      "Retour au calme : 3 min de marche lente + étirements",
+      "Tirage vertical : 3×12, charge légère, barre devant la poitrine"
+    ]
   },
-  "conseil": "Dimanche de repos : le corps récupère et se renforce pendant que tu ne fais rien. Marche tranquille, étirements doux et bonne hydratation suffisent. Couche-toi à une heure raisonnable pour être en forme demain, et garde le cœur sous ta limite sur le tapis.",
-  "demain": "Tapis japonais (5 × 3 min tranquille / 3 min fort, fort à 5,5 km/h) + tirage vertical léger, 3×12"
+  "conseil": "Semaine allégée avant Noël : on reste sur les chiffres de la semaine 6, sans chercher à en faire plus. Mollet qui tire ou crampe : pente à 0 et on ralentit. Au tirage vertical, ménage l'épaule : charge légère, jamais derrière la nuque, et on baisse si ça tire. Bois bien avant de commencer.",
+  "demain": "Repos"
 }
