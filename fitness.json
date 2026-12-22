@@ -1,18 +1,18 @@
 {
   "date": "2026-12-22",
-  "maj": "2026-12-22T06:52:00",
-  "moment": "matin",
+  "maj": "2026-12-22T16:55:00",
+  "moment": "17 h",
   "seance": {
-    "titre": "Elliptique endurance + shoulder press + crunch",
+    "titre": "Elliptique endurance + dos & jambes",
     "duree": "40 min",
     "exercices": [
       "Échauffement : 5 min elliptique, niveau 6, 50-55 tr/min",
       "25 min elliptique, niveau 9-11, 55-60 tr/min, tu peux parler",
-      "Shoulder press : 3×12, très léger, amplitude réduite",
-      "Crunch machine : 3×12, dos calé, mouvement lent (36 à 41)",
+      "Lat pulldown : 3×12, départ 30 kg, barre vers la poitrine",
+      "Leg press : 3×12, très léger, courte amplitude",
       "Étirements doux : 3 min"
     ]
   },
-  "conseil": "Garde un rythme où tu peux parler et reste sous 138 battements par minute. Si les jambes tirent, baisse d'un niveau sans hésiter. Pour l'épaule, charge légère et gestes courts : au moindre signal, on saute l'exercice.",
+  "conseil": "Il reste de la place dans ta journée : fais cette séance ce soir, tranquillement, en gardant un rythme où tu peux parler. Pour les jambes, charge très légère et gestes courts, et au moindre signal on s'arrête. Ça compte déjà d'avoir tenu le rythme depuis le début de semaine.",
   "demain": "Vélo en intervalles + chest press + leg extension"
 }
