@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-22",
-  "maj": "2026-12-22T16:55:00",
-  "moment": "17 h",
+  "date": "2026-12-23",
+  "maj": "2026-12-23T06:55:00",
+  "moment": "matin",
   "seance": {
-    "titre": "Elliptique endurance + dos & jambes",
+    "titre": "Vélo en intervalles + pecs & quadriceps",
     "duree": "40 min",
     "exercices": [
-      "Échauffement : 5 min elliptique, niveau 6, 50-55 tr/min",
-      "25 min elliptique, niveau 9-11, 55-60 tr/min, tu peux parler",
-      "Lat pulldown : 3×12, départ 30 kg, barre vers la poitrine",
-      "Leg press : 3×12, très léger, courte amplitude",
+      "Échauffement : 5 min de vélo tranquille, niveau 5-7",
+      "6 fois : 3 min tranquille, puis 45 s plus fort (niveau 9-11)",
+      "Chest press : 3×12, départ 25 kg, charge modérée",
+      "Leg extension : 3×12, léger, mouvement lent",
       "Étirements doux : 3 min"
     ]
   },
-  "conseil": "Il reste de la place dans ta journée : fais cette séance ce soir, tranquillement, en gardant un rythme où tu peux parler. Pour les jambes, charge très légère et gestes courts, et au moindre signal on s'arrête. Ça compte déjà d'avoir tenu le rythme depuis le début de semaine.",
-  "demain": "Vélo en intervalles + chest press + leg extension"
+  "conseil": "Les pecs ont déjà bossé hier : reste sur 25 kg au chest press, sans chercher plus lourd. Aux efforts forts, garde un rythme où tu peux dire quelques mots, et si la cuisse force sur le vélo, passe à l'elliptique avec les mêmes intervalles. Genou et épaule : mouvements lents, amplitude courte, et au moindre signal on s'arrête.",
+  "demain": "Jeudi (optionnel) : elliptique endurance + crunch et shoulder press"
 }
