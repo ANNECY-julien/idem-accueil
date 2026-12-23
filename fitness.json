@@ -1,18 +1,18 @@
 {
   "date": "2026-12-23",
-  "maj": "2026-12-23T06:55:00",
-  "moment": "matin",
+  "maj": "2026-12-23T16:55:00",
+  "moment": "17 h",
   "seance": {
     "titre": "Vélo en intervalles + pecs & quadriceps",
     "duree": "40 min",
     "exercices": [
       "Échauffement : 5 min de vélo tranquille, niveau 5-7",
       "6 fois : 3 min tranquille, puis 45 s plus fort (niveau 9-11)",
-      "Chest press : 3×12, départ 25 kg, charge modérée",
+      "Chest press : 3×12, charge modérée",
       "Leg extension : 3×12, léger, mouvement lent",
       "Étirements doux : 3 min"
     ]
   },
-  "conseil": "Les pecs ont déjà bossé hier : reste sur 25 kg au chest press, sans chercher plus lourd. Aux efforts forts, garde un rythme où tu peux dire quelques mots, et si la cuisse force sur le vélo, passe à l'elliptique avec les mêmes intervalles. Genou et épaule : mouvements lents, amplitude courte, et au moindre signal on s'arrête.",
+  "conseil": "Séance du jour faite, bravo : le plus dur est derrière toi. Ce soir, bois bien, mange un vrai repas avec des protéines et fais quelques étirements doux. Demain, la séance est optionnelle : fais-la seulement si tu te sens frais, sinon un peu de marche suffit.",
   "demain": "Jeudi (optionnel) : elliptique endurance + crunch et shoulder press"
 }
